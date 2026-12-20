@@ -4,7 +4,7 @@
 
 Keep your wand trained on the doorway while you look down a side passage. In the dungeon, you see the world in stereoscopic 3D, aim with your right hand and move your left hand independently. Point at a nearby amulet to compare it with the one you're wearing before you pick it up.
 
-**[Download mod · Windows x64](https://github.com/lordjuergen/Ziggurat-2-VR/releases/tag/v0.1.12)** &nbsp; · &nbsp; [Installation](#installation) &nbsp; · &nbsp; [Controls](#controls)
+**[Download mod · Windows x64](https://github.com/WyldBitLabs/Ziggurat-2-VR/releases/tag/v0.1.12)** &nbsp; · &nbsp; [Installation](#installation) &nbsp; · &nbsp; [Controls](#controls)
 
 | VR settings | Moving the minimap | Crosshair preview |
 |:---:|:---:|:---:|
@@ -22,7 +22,7 @@ Other headsets, controllers and runtimes are untested. This build uses a right-h
 ## Installation
 
 1. Close the game. In Steam, right-click **Ziggurat 2** and choose **Manage → Browse local files**.
-2. Download `Ziggurat2VR-0.1.12-Windows-x64.zip` from [Releases](https://github.com/lordjuergen/Ziggurat-2-VR/releases/tag/v0.1.12). Skip GitHub's automatic *Source code* archives.
+2. Download `Ziggurat2VR-0.1.12-Windows-x64.zip` from [Releases](https://github.com/WyldBitLabs/Ziggurat-2-VR/releases/tag/v0.1.12). Skip GitHub's automatic *Source code* archives.
 3. Open `Spielordner` inside the ZIP and copy **its contents** into the game folder. You should see `winhttp.dll` next to `Ziggurat2.exe`.
 4. Connect your headset, wake both controllers and start the game normally through Steam. Look straight ahead for a moment while the view centers.
 

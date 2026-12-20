@@ -4,7 +4,7 @@
 
 Richte deinen Zauberstab auf die Tür und wirf gleichzeitig einen Blick in den Seitengang. Im Dungeon siehst du die Spielwelt in stereoskopischem 3D, zielst mit der rechten Hand und bewegst die linke unabhängig davon. Zeig auf ein Amulett in Reichweite, um es vor dem Aufheben mit deinem eigenen zu vergleichen.
 
-**[Mod herunterladen · Windows x64](https://github.com/lordjuergen/Ziggurat-2-VR/releases/tag/v0.1.12)** &nbsp; · &nbsp; [Installation](#installation) &nbsp; · &nbsp; [Steuerung](#steuerung)
+**[Mod herunterladen · Windows x64](https://github.com/WyldBitLabs/Ziggurat-2-VR/releases/tag/v0.1.12)** &nbsp; · &nbsp; [Installation](#installation) &nbsp; · &nbsp; [Steuerung](#steuerung)
 
 | VR-Einstellungen | Minimap verschieben | Fadenkreuz auswählen |
 |:---:|:---:|:---:|
@@ -22,7 +22,7 @@ Andere Headsets, Controller und Laufzeiten sind bisher ungetestet. Die Belegung 
 ## Installation
 
 1. Schließe das Spiel. Klicke in Steam mit der rechten Maustaste auf **Ziggurat 2** und wähle **Verwalten → Lokale Dateien durchsuchen**.
-2. Lade unter [Releases](https://github.com/lordjuergen/Ziggurat-2-VR/releases/tag/v0.1.12) die Datei `Ziggurat2VR-0.1.12-Windows-x64.zip` herunter. Die automatisch erzeugten *Source code*-Archive kannst du überspringen.
+2. Lade unter [Releases](https://github.com/WyldBitLabs/Ziggurat-2-VR/releases/tag/v0.1.12) die Datei `Ziggurat2VR-0.1.12-Windows-x64.zip` herunter. Die automatisch erzeugten *Source code*-Archive kannst du überspringen.
 3. Öffne in der ZIP den Ordner `Spielordner` und kopiere **seinen Inhalt** in den Spielordner von Steam. Danach sollte `winhttp.dll` direkt neben `Ziggurat2.exe` liegen.
 4. Verbinde das Headset, schalte beide Controller ein und starte das Spiel wie gewohnt über Steam. Schau kurz geradeaus, während die Mod die Sicht zentriert.
 
